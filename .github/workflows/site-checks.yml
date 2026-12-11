@@ -28,3 +28,12 @@ jobs:
           package-manager-cache: false
       - run: node --check site.js
       - run: node scripts/check_contact.cjs
+
+  classic-required-check:
+    name: Site checks
+    needs: site-checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - name: Confirm required validation succeeded
+        run: echo 'Static site and input safety checks passed.'
