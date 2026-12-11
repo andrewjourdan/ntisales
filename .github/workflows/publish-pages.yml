@@ -12,6 +12,8 @@ concurrency:
 jobs:
   build:
     name: Validate and package website
+    outputs:
+      artifact-name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -34,6 +36,7 @@ jobs:
           cp index.html site.js CNAME robots.txt sitemap.xml _site/
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: _site
   deploy:
     name: Deploy website
@@ -54,4 +57,5 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         with:
+          artifact_name: ${{ needs.build.outputs.artifact-name }}
           timeout: 600000
