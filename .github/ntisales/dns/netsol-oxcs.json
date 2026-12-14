@@ -1,0 +1,12 @@
+[
+  {
+    "protocol": "IMAP",
+    "hostname": "netsol-imap-oxcs.hostingplatform.com",
+    "managed_by": "Network Solutions"
+  },
+  {
+    "protocol": "SMTP",
+    "hostname": "netsol-smtp-oxcs.hostingplatform.com",
+    "managed_by": "Network Solutions"
+  }
+]
