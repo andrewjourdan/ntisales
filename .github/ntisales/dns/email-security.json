@@ -1,0 +1,16 @@
+[
+  {
+    "name": "_dmarc.ntisales.com",
+    "type": "TXT",
+    "content": "\"v=DMARC1; p=reject; pct=100; rua=mailto:98f3e0a38a5e4287bb21259bdd62faa7@dmarc-reports.cloudflare.net\"",
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "name": "ntisales.com",
+    "type": "TXT",
+    "content": "v=spf1 include:spf.registeredsite.com include:spf.cloudus.oxcs.net ~all",
+    "ttl": 1,
+    "proxied": false
+  }
+]
