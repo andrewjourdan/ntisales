@@ -1,0 +1,34 @@
+[
+  {
+    "name": "ntisales.com",
+    "type": "MX",
+    "content": "mx001.netsol.xion.oxcs.net",
+    "priority": 10,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "name": "ntisales.com",
+    "type": "MX",
+    "content": "mx002.netsol.xion.oxcs.net",
+    "priority": 10,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "name": "ntisales.com",
+    "type": "MX",
+    "content": "mx003.netsol.xion.oxcs.net",
+    "priority": 10,
+    "ttl": 1,
+    "proxied": false
+  },
+  {
+    "name": "ntisales.com",
+    "type": "MX",
+    "content": "mx004.netsol.xion.oxcs.net",
+    "priority": 10,
+    "ttl": 1,
+    "proxied": false
+  }
+]
